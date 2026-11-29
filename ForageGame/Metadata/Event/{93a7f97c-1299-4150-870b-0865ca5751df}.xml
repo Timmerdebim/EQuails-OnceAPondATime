@@ -5,7 +5,7 @@
 			<value>LyriaKalimba</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{66852070-6cab-4aa8-b508-47a9922efcd5}</destination>
@@ -80,7 +80,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{5c8674fe-cffa-4b7f-9ec8-c70369f3a986}">
 		<property name="volume">
-			<value>-4</value>
+			<value>-7</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{f0ba65b4-0e93-474b-abd5-a6f96ee93738}</destination>
@@ -126,33 +126,31 @@
 	<object class="MixerBusEffectChain" id="{f2e7206e-bd55-4057-9eb1-0968d8b55193}">
 		<relationship name="effects">
 			<destination>{269a09f0-c7e1-4bbb-98e0-b1e37774a453}</destination>
-			<destination>{884acba1-0437-43ef-9cac-f44748b786ef}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{4309932d-a0ac-459e-aab1-d6c3eddda0ee}" />
 	<object class="MultiSound" id="{c0a21024-984f-4bc8-99cb-f02b7f26ce58}">
 		<relationship name="sounds">
-			<destination>{9eae0491-f065-47c5-a880-909cc87a4300}</destination>
-			<destination>{cb4ae04f-ba0f-49f3-93de-63cfab2cf636}</destination>
-			<destination>{8ceb7ccc-0630-4c6a-b854-1aa70d44215b}</destination>
+			<destination>{c5056810-62b2-4984-90b1-64ae86a08f64}</destination>
+			<destination>{09c802cc-8123-428e-b8ee-952d64851998}</destination>
+			<destination>{6ef7135c-b028-43d3-9010-1955caa8ad61}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{ad54fcd7-a057-4eff-ba39-3b2b6324a2a3}" />
 	<object class="MixerBusFader" id="{269a09f0-c7e1-4bbb-98e0-b1e37774a453}" />
-	<object class="SpatialiserEffect" id="{884acba1-0437-43ef-9cac-f44748b786ef}" />
-	<object class="SingleSound" id="{9eae0491-f065-47c5-a880-909cc87a4300}">
-		<relationship name="audioFile">
-			<destination>{73ffc3a4-c0e5-4109-aed2-0924cab8f950}</destination>
+	<object class="EventSound" id="{c5056810-62b2-4984-90b1-64ae86a08f64}">
+		<relationship name="event">
+			<destination>{5aa623f2-6524-43e2-9e00-48966415869e}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{cb4ae04f-ba0f-49f3-93de-63cfab2cf636}">
-		<relationship name="audioFile">
-			<destination>{dca0eb68-24cf-49d8-b3ae-74fe69c4ed1d}</destination>
+	<object class="EventSound" id="{09c802cc-8123-428e-b8ee-952d64851998}">
+		<relationship name="event">
+			<destination>{d1b891f8-4c41-4c9d-9bd6-43b6bd6695dd}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{8ceb7ccc-0630-4c6a-b854-1aa70d44215b}">
-		<relationship name="audioFile">
-			<destination>{74252112-410d-4129-bb2e-b1fa3ce98997}</destination>
+	<object class="EventSound" id="{6ef7135c-b028-43d3-9010-1955caa8ad61}">
+		<relationship name="event">
+			<destination>{de5ab406-7e2e-4747-9ffb-c87ffff95858}</destination>
 		</relationship>
 	</object>
 </objects>

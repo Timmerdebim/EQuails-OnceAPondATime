@@ -393,13 +393,14 @@ Required-Items: TemporaryWingfix
 
         Stage: 7
         Emotion: Surprised
-        Oh, you can stay here to if you want!
+        Oh, you can stay here too if you want!
 
         Stage: 8
         Emotion: HappyTalking
         No worries, you're a friend after all!
 
         Stage: 9
+        Actions: give_flag_mosswick_found_in_sanctuary
         I'd love to sit here together... with you.
 
 
@@ -411,21 +412,9 @@ Required-Items: TemporaryWingfix
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 --- Stage
 Flags: LyriaGrieving
-Required-Items:
+Absent-Flags: MosswickFoundInSanctuary
 
     Location: Sanctuary 
     <main>
@@ -440,59 +429,103 @@ Required-Items:
         Oh, hey friend!
 
         Stage: 2
-        I... uhm...
+        I... wasn't expecting to see you here.
 
         Stage: 3
         Emotion: SadTalking
-        I saw Lyria at one of the ponds earlier.
+        It's... kind of my little safe space, you know?
 
         Stage: 4
-        She looked really upset...
+        Why I'm here? Oh, uhm...
 
-        Stage: 5
-        So... I tried to cheer her up.
 
-        Stage: 6
-        She said she was sorry about my flowers.
 
-        Stage: 7
-        That she'd let all of them die.
 
-        Stage: 8
+
+
+
+
+--- Stage
+Flags: LyriaGrieving, MosswickFoundInSanctuary
+
+    Location: Sanctuary 
+    <main>
+    BaseEmotion: Sad
+
+        Stage: 0
         Emotion: Sad
         ...
 
-        Stage: 9
+        Stage:  1
+        Emotion: Surprised
+        Oh, hello again friend!
+
+        Stage: 2
+        I... uhm...
+
+
+
+
+
+--- Stage
+Flags: LyriaGrieving
+Required-Items:
+
+    Location: Sanctuary 
+    <main>
+    BaseEmotion: Sad
+
+        Stage: 0
+        Emotion: SadTalking
+        I saw Lyria at one of the ponds earlier.
+
+        Stage: 1
+        She looked really upset...
+
+        Stage: 2
+        So... I tried to cheer her up.
+
+        Stage: 3
+        She said she was sorry about my flowers.
+
+        Stage: 4
+        That she'd let all of them die.
+
+        Stage: 5
+        Emotion: Sad
         ...
 
-        Stage: 10
+        Stage: 6
+        ...
+
+        Stage: 7
         Emotion: HappyTalking
         Well, I was a bit surprised, actually.
 
-        Stage: 11
+        Stage: 8
         Those flowers were just small presents.
 
-        Stage: 12
+        Stage: 9
         I don't expect plucked flowers to last, you know?
 
-        Stage: 13
+        Stage: 10
         Emotion: Happy
         ...
 
-        Stage: 14
+        Stage: 11
         Emotion: SadTalking
         I told her I could always bring more.
 
-        Stage: 15
+        Stage: 12
         But...
 
-        Stage: 16
+        Stage: 13
         She said she doesn't want flowers anymore.
 
-        Stage: 17
+        Stage: 14
         She asked me to play my flute for her.
 
-        Stage: 18
+        Stage: 15
         I told her I'd left it at home.
 
 

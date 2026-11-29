@@ -97,17 +97,21 @@ namespace Weather
             volume.weight = 0f; //to be sure
             volume.enabled = false;
 
+
             //turn off the particle emitters, and wait for their particles to die and stop them fully (resources)
             foreach (var ps in particleSystems.Keys)
             {
                 ps.Stop(true, ParticleSystemStopBehavior.StopEmitting);
-                StartCoroutine(WaitForParticlesAndStop());
+                if(gameObject.activeInHierarchy) //silences the error on quit to main menu
+                {
+                    StartCoroutine(WaitForParticlesAndStop());
+                }
             }
 
             //turn off the behaviors too
             foreach(var behavior in _behaviours)
             {
-                Debug.LogError($"[Weather: {Id}]: DISABLING {behavior}");
+                // Debug.LogError($"[Weather: {Id}]: DISABLING {behavior}");
                 behavior.SetBlend(0f); //mostly for resuming purposes
                 behavior.enabled = false; 
             }

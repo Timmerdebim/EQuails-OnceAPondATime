@@ -283,13 +283,18 @@ Actions: start_animation_bracken_busy
         
         Stage: 5
         Actions: give_recipe_temporary_wingfix_on_close
-        Now good luck Duckie! I Hope you recover quickly!
+        Now good luck Duckie! I hope you recover quickly!
+
+--- Stage
+Flags: ObtainedTemporaryWingfixRecipe
+Absent-Items:TemporaryWingfix
+
+    Location: Lab
+    BaseEmotion: Happy
 
         Stage: repeat
         Emotion: HappyTalking
         Good luck crafting the brace! I hope it helps you a lot!
-
-
 
 
 
@@ -385,16 +390,24 @@ Flags: BrackenPlaysGuitar
         Ugh, come on...
 
         Stage: 1
-        No... focus...
+        Why doesn't it sound the same...?
 
         Stage: 2
         This part used to be so simple...
 
-        Stage: 3
-        It doesn't sound the same...?
-
         Stage: 4
         ...
+
+        Stage: 5
+        Emotion: NeutralTalking
+        Oh, hey there Duckie.
+
+        Stage: 6
+        Can you... leave me alone for a bit?
+
+        Stage: 7
+        Emotion: Guitar
+        I need some time to myself here.
 
 
 

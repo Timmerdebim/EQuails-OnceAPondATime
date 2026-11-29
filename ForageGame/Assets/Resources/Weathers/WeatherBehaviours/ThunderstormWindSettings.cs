@@ -32,7 +32,7 @@ namespace Weather
 
         private void OnEnable()
         {
-            Debug.LogError("Thunder behavior ENABLED!!!");
+            // Debug.LogError("Thunder behavior ENABLED!!!");
             _originalTree    = ReadState(homeTreeMaterial);
             _originalFoliage = ReadState(homeFoliageMaterial);
 

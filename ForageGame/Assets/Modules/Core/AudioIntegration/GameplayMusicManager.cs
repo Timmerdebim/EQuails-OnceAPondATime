@@ -36,6 +36,7 @@ namespace AudioIntegration
         private float nextScheduleTime; //next time the manager will attempt to play something
         [SerializeField] private Vector2 scheduleDelayRange = new Vector2(10f, 40f);
         [SerializeField] private Vector2 priorityScheduleDelayRange = new(4f, 8f);
+        [SerializeField] private float defaultSchedulingCooldown = 60f; //cooldown between theme play attempts, not actual theme cooldowns. Mostly to prevent back to back playback
         private MusicTheme priorityTheme; //these are themes that are tried first, mostly used for newly unlocked themes.
 
         void OnEnable()  => AudioManager.Instance.Register(this);
@@ -65,7 +66,7 @@ namespace AudioIntegration
         bool OnCooldown(MusicTheme t) => unlockedThemes.TryGetValue(t, out var end) && Time.time < end;
 
 
-        private void SetNewScheduleTime() => nextScheduleTime = Time.time + Random.Range(scheduleDelayRange.x, scheduleDelayRange.y);
+        private void SetNewScheduleTime(float delay=0f) => nextScheduleTime = Time.time + delay + Random.Range(scheduleDelayRange.x, scheduleDelayRange.y);
 
         private void TrySchedule()
         {
@@ -108,7 +109,7 @@ namespace AudioIntegration
                     { 
                         Debug.Log($"[GameplayMusicManager]: Theme finished! scheduling next theme...");
                         StopCurrentTheme();
-                        SetNewScheduleTime();
+                        SetNewScheduleTime(defaultSchedulingCooldown);
                         state = MusicManagerState.Scheduling;
                     }
                     break;

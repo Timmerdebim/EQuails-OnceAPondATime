@@ -211,7 +211,7 @@ public class RegionManager : MonoBehaviour
         {
             if(region.ambienceEvent.IsNull)
             {
-                Debug.Log($"[RegionManager]: Region has no ambience event assigned: {region}. Skipping!");
+                // Debug.Log($"[RegionManager]: Region has no ambience event assigned: {region}. Skipping!");
             }
             else if (ambience.TryGetValue(region.ambienceEvent, out float existing))
                 ambience[region.ambienceEvent] = existing + weight;
@@ -236,7 +236,7 @@ public class RegionManager : MonoBehaviour
         float total = ambience.Values.Sum();
         if (total < .85f) //leave some room for inaccurate transitions
         {
-            Debug.Log("Filling with default ambience!");
+            //Debug.Log("Filling with default ambience!");
             if (ambience.TryGetValue(defaultAmbience, out float existing)) //do not override if the default ambience is already present (somehow)
                 ambience[defaultAmbience] = existing + (1f-total);
             else
