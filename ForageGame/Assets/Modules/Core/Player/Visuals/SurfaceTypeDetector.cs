@@ -63,7 +63,7 @@ public class SurfaceTypeDetector : MonoBehaviour
 
         if (hitCount == 0) 
         {
-            Debug.LogError($"[SurfaceTypeDetector]: No raycast hits detected under the player, defaulting to Grass!)");
+            Debug.LogWarning($"[SurfaceTypeDetector]: No raycast hits detected under the player, defaulting to Grass!)");
             return defaultSurfaceTypeEntry;
         }
 
