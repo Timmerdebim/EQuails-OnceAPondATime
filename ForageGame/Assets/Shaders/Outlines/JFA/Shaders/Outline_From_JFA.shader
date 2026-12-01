@@ -155,7 +155,8 @@ Shader "Hidden/OutlineFromJFA"
                 
                 float distanceToSeed = DistanceToSeed(pixel_uv, seed_uv);
 
-                float outlineWidth = _OutlineWidth;
+                //float outlineWidth = _OutlineWidth;
+                float outlineWidth = _OutlineWidth * (_ScreenParams.y / 1080.0);
                 
                 if (_DoWobbleBool >= 0.5)
                 {
