@@ -399,6 +399,7 @@ namespace NPC
 
         public void UnlockMusicTheme(MusicTheme theme) => GameplayMusicManager.Instance.UnlockTheme(theme);
         public void QueueMusicTheme(MusicTheme theme) => GameplayMusicManager.Instance.QueuePriorityTheme(theme);
+        public void RestartMusicScheduling() => GameplayMusicManager.Instance.RestartScheduling();
     
         public void InvokeActionOnClose(string actionName)
         {
