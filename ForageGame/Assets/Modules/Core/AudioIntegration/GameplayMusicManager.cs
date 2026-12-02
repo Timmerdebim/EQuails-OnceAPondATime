@@ -199,7 +199,7 @@ namespace AudioIntegration
 
         private void StopCurrentTheme()
         {
-            Debug.Log($"Stopping current theme???");
+            //Debug.Log($"Stopping current theme???");
             if(IsPlaying() && currentThemeInstance.isValid())
             {
                 currentThemeInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
@@ -231,7 +231,7 @@ namespace AudioIntegration
             state = MusicManagerState.Scheduling;
             if(!CheckInstantThemeEligible())
             {
-                SetNewScheduleTime();
+                SetNewScheduleTime(defaultSchedulingCooldown); //makes sure cutscenes or forced silences get some time before anything else plays
             }
         }
 
