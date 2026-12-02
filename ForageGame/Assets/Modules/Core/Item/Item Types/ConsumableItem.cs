@@ -26,7 +26,7 @@ namespace TDK.ItemSystem.Types
 
         public bool TryUseOther() //i.e. Princess 'using' the bottle of water; skip all the player focused stuff, like Sfx
         {
-            if (!InventoryController.Instance.TryRemoveItemAtCurrent(this))
+            if (!InventoryController.Instance.TryRemoveItemAtAny(this))
                 return false;
 
             if (returnItem != null)
