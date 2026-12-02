@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3334149560173749496}
   - component: {fileID: 6460338935998657903}
   - component: {fileID: 4430357375936663589}
+  - component: {fileID: 2442858740432294659}
   m_Layer: 7
   m_Name: Lyria Door
   m_TagString: Untagged
@@ -70,6 +71,13 @@ MonoBehaviour:
       Data3: 633847466
       Data4: -220729828
     Path: event:/Sfx/Gadgets/LyriaCageDoor
+  secondActivateEvent:
+    Guid:
+      Data1: 943954140
+      Data2: 1186512395
+      Data3: -1473415513
+      Data4: 714780778
+    Path: event:/Sfx/Jingles/YouDidIt
   deactivateEvent:
     Guid:
       Data1: 0
@@ -113,6 +121,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _particleSystems:
   - {fileID: 1519730834089334275}
+--- !u!114 &2442858740432294659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2706842771944360847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 943954140
+      Data2: 1186512395
+      Data3: -1473415513
+      Data4: 714780778
+    Path: event:/Sfx/Jingles/YouDidIt
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &5250981572046244054
 GameObject:
   m_ObjectHideFlags: 0

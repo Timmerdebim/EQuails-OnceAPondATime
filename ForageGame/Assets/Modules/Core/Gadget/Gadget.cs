@@ -30,6 +30,7 @@ namespace TDK.Gadgets
         //~Lars
         [Header("Sound Options")]
         [SerializeField] private FMODUnity.EventReference activateEvent;
+        [SerializeField] private FMODUnity.EventReference secondActivateEvent; //whooooops nobody look at this
         [SerializeField] private FMODUnity.EventReference deactivateEvent;
 
 
@@ -62,6 +63,7 @@ namespace TDK.Gadgets
                 {
                     //yes, this is indeed what FMOD null references look like
                     if (activateEvent.ToString().Length > 0) FMODUnity.RuntimeManager.PlayOneShot(activateEvent, transform.position);
+                    if (secondActivateEvent.ToString().Length > 0) FMODUnity.RuntimeManager.PlayOneShot(secondActivateEvent, transform.position);
                     OnActivate.Invoke();
                 }
                 else 
