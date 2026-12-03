@@ -560,6 +560,13 @@ namespace NPC
         public void UnlockMusicTheme(MusicTheme theme) => GameplayMusicManager.Instance.UnlockTheme(theme);
         public void QueueMusicTheme(MusicTheme theme) => GameplayMusicManager.Instance.QueuePriorityTheme(theme);
 
+
+        //dangerous
+        public void DisableStatusIndicator() 
+        {
+            if(statusIndicator && statusIndicator.gameObject.activeSelf) statusIndicator.gameObject.SetActive(false);
+        }
+
         public void InvokeActionOnClose(string actionName)
         {
             if (actionToTriggerAfterDialogue != null) Debug.LogWarning($"[ReadableController: {transform.parent.gameObject.name}] there is already an action set to be triggered after dialogue, overwriting! Previous flag: {actionToTriggerAfterDialogue}, new action: {actionName}");
