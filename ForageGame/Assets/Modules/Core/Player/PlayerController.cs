@@ -213,7 +213,7 @@ namespace TDK.PlayerSystem
                 {
                     Player.Instance.playerThinkingHints.ShowWingBrokenThought();
                 }
-                else if (wingLevel == 1 && energy > Player.Instance.hopEnergy)
+                else if (wingLevel == 1 && energy > (Player.Instance.hopEnergy/2)) // more linient hopping
                 {
                     _animator.IsJumping(true);
                     onJump?.Invoke();
