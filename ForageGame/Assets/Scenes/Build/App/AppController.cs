@@ -88,7 +88,7 @@ public class AppController : MonoBehaviour
         await MainMenuController.Instance.Load(loadCredits: true);
     }
 
-    private readonly string[] _worldIds = { "1", "2", "3" };
+    private readonly string[] _worldIds = { "0", "1", "2" };
 
     public async Task ToNewWorld(string worldId = null)
     {
