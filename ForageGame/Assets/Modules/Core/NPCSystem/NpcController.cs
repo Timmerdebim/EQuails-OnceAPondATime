@@ -431,6 +431,7 @@ namespace NPC
             {
                 StoryFlagManager.Instance.AddFlag(args.OnSuccess);
                 _lastActiveLocation.MessageRead = false; //IMPORTANT: this hack is what makes it seem like dialogue is continuous in our item taking instead of closing and re-opening
+                _lastActiveLocation.HideStatusIndicator(); //what a hack, brilliant
             }
         }
 
