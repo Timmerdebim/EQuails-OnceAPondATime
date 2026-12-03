@@ -30754,14 +30754,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.size
-      value: 7
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[4].dialogueAction
+      value: give_flag_mosswick_home_read
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[5].dialogueAction
-      value: give_flag_finale_bracken_on_beach
+      value: give_flag_grimble_rejected_mosswick
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].dialogueAction
+      value: give_flag_finale_bracken_on_beach
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].dialogueAction
       value: give_flag_finale_mosswick_present
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
@@ -30769,7 +30777,19 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[4].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
@@ -30777,11 +30797,27 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4239644425040170109}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4239644425040170109}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[4].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: GiveStoryFlagOnClose
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: GiveStoryFlagOnClose
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: GiveStoryFlagOnClose
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
@@ -30789,15 +30825,35 @@ PrefabInstance:
       value: NPC.NpcController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: NPC.NpcController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[4].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 11400000, guid: 78f26580ac3f64bcea1132fca7c40d39, type: 2}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[5].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 11400000, guid: a8f1292f8274d43b8ade2e08a806a24c, type: 2}
+      objectReference: {fileID: 11400000, guid: 495d1f9e9b51944bdbb47326f5d7b229, type: 2}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
+      objectReference: {fileID: 11400000, guid: a8f1292f8274d43b8ade2e08a806a24c, type: 2}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
       objectReference: {fileID: 11400000, guid: 6a457c80b6ecf4395ad277088e8b6aad, type: 2}
     - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[4].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: StoryFlag, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
       propertyPath: dialogueActionMap.Array.data[6].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: StoryFlag, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1880323978958070902, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
+      propertyPath: dialogueActionMap.Array.data[7].gadgetAction.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: StoryFlag, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2147163038068169210, guid: 95259dff32b9c49d4bf5e886ef641c44, type: 3}
