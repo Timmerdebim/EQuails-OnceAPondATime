@@ -43,7 +43,11 @@ namespace TDK.ItemSystem.Types
                 return false;
 
             RuntimeManager.PlayOneShot(consumeSfx);
-            if(consumableEnergy >= 0) Player.Instance.energy.TakeDamage(-consumableEnergy); //now I see why you did it like this, 10/10 code
+            if(consumableEnergy >= 0) 
+            {
+                Player.Instance.energy.TakeDamage(-consumableEnergy); //now I see why you did it like this, 10/10 code
+                Player.Instance.energy.AddEnergy(consumableEnergy * 2); // add 2x the energy (ie. energy regen effect stronger than healing effect)
+            }
             else Player.Instance.energy.Hit(consumableEnergy); //plays the vfx/sfx, but is throttled by iframes (won't fix)
 
             if (returnItem != null)

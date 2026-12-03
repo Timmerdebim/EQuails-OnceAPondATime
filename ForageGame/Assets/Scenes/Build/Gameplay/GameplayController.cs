@@ -9,6 +9,7 @@ using TDK.ItemSystem.Types;
 using TDK.ItemSystem.Inventory;
 using AudioIntegration;
 using UnityEngine.Events;
+using TDK.CameraSystem;
 
 public class GameplayController : MonoBehaviour
 {
@@ -17,6 +18,7 @@ public class GameplayController : MonoBehaviour
     public enum State { Paused, Playing, Busy, Initial }
     public State _state { get; private set; } = State.Initial;
     [SerializeField] private TransitionScreenController _tsc;
+    [SerializeField] private CameraController _cameraController;
     [SerializeField] public SaveManager _saveManager;
     [SerializeField] private CutoutController _cutoutController;
     [SerializeField] public UnityEvent onWakeUp; //for the bed to respond to it with an sfx
@@ -152,6 +154,7 @@ public class GameplayController : MonoBehaviour
         await Task.Delay(Mathf.CeilToInt(0.5f * 1000)); //animation (1 sec.) (cut at 0.5 sec.)
 
         await UnloadWorld();
+        SwimCamZone.ResetCounter(); //reset the swim cam zone counter, so the camera doesn't stay zoomed out after death
         await LoadWorld();
 
         Player.Instance.energy.TakeDamage(-9999);
@@ -258,6 +261,7 @@ public class GameplayController : MonoBehaviour
         SaveManager.Instance.LoadWorld();
         await AwaitSaftey();
         await AwaitPadding();
+        _cameraController.TeleportToTarget();
         _tsc.FadeIn();
         RegionManager.Instance.EnableScanning();
         GameplayMusicManager.Instance.RestartScheduling();

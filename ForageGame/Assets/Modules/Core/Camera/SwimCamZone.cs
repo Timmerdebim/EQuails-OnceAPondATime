@@ -27,5 +27,11 @@ namespace TDK.CameraSystem
                 if (_counter < 0) _counter = 0;
             }
         }
+
+        static public void ResetCounter()
+        {
+            _counter = 0;
+            if (Player.Instance != null) Player.Instance._cameraTarget.localScale = new(12, 1, 1);
+        }
     }
 }
