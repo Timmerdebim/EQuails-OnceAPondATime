@@ -4,6 +4,8 @@ using UnityEngine.Rendering;
 using UnityEngine.Rendering.RenderGraphModule;
 using UnityEngine.Rendering.Universal;
 
+// I dislike outlines.
+
 public class JFA_Outline_Feature : ScriptableRendererFeature
 {
     JFA_Outline_Main_Pass _pass;
