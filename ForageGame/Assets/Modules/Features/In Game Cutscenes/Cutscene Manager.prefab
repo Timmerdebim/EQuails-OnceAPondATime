@@ -12132,6 +12132,7 @@ MonoBehaviour:
   _cameraTarget: {fileID: 6857925079942156803}
   _cameraController: {fileID: 0}
   _tsc: {fileID: 0}
+  _hideCanvases: []
   caveChuckPosition: {x: 180, y: 11.5, z: 215}
   finalePosition: {x: -1.5, y: 11, z: -3}
 --- !u!1 &771558500959415983
@@ -12770,6 +12771,7 @@ Transform:
   - {fileID: 2365937251553736598}
   - {fileID: 7626950223225957967}
   - {fileID: 8502679532115702802}
+  - {fileID: 5993354667332337577}
   m_Father: {fileID: 4843242389577812579}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &988948335014250894
@@ -41271,6 +41273,69 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &8501767959363518194
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5993354667332337577}
+  - component: {fileID: 4641476889425084210}
+  m_Layer: 0
+  m_Name: SailingJingle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &5993354667332337577
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8501767959363518194}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3169982841577563265}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4641476889425084210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8501767959363518194}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1769113719
+      Data2: 1075545210
+      Data3: -1656957308
+      Data4: -945217227
+    Path: event:/Sfx/Jingles/AHappyEnd
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &8514297335600803308
 GameObject:
   m_ObjectHideFlags: 0
