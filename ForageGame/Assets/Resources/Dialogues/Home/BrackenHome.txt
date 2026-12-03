@@ -40,8 +40,17 @@ Absent-Items: TemporaryWingfix
         Stage: 4
         Actions: face_away_from_player
         Emotion: Sad
-        It's still early.
+        It's still early...
+        
 
+        Stage: 5
+        Actions: face_away_from_player, give_flag_bracken_tree_inspection_done
+        Guess I'll check again later...
+
+
+--- Stage
+Flags: BrackenTreeInspectionDone
+Absent-Items: TemporaryWingfix
 
 --- Stage
 Flags: ObtainedTemporaryWingfixRecipe
@@ -507,7 +516,7 @@ Flags: MosswickHome
 
 
 --- Stage
-Flags: MosswickHome
+Flags: MosswickHomeRead
 <RequireTimePassing>
     Location: Log
     BaseEmotion: Sitting
